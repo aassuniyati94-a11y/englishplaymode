@@ -974,3 +974,7 @@ render();
 
 </body>
 </html>
+</html>
+"""
+
+components.html(html_code, height=1000, scrolling=True)
